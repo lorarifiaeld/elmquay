@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_spaces() {
-    std::string text = "a b  c   d";
-    int spaces = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == ' ') spaces += 1;
-    }
-    (void)spaces;
-}
-
 void alternate_sum() {
     int acc = 0;
     for (int i = 1; i <= 12; ++i) {
@@ -25,24 +16,16 @@ void integer_power() {
     (void)power;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 extern "C" int placid_beacon();
-extern "C" void brisk_lantern();
-extern "C" void cedar_harbor();
-extern "C" void golden_prism();
+extern "C" void noble_delta();
+extern "C" void prime_compass();
+extern "C" void verdant_fjord();
 
 int main() {
-    count_spaces();
     alternate_sum();
     integer_power();
-    text_length();
-    brisk_lantern();
-    cedar_harbor();
-    golden_prism();
+    noble_delta();
+    prime_compass();
+    verdant_fjord();
     return placid_beacon();
 }
